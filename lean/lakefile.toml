@@ -1,0 +1,6 @@
+name = "local_cert_phase"
+version = "0.1.0"
+defaultTargets = ["LocalCertPhase"]
+
+[[lean_lib]]
+name = "LocalCertPhase"

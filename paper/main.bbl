@@ -1,0 +1,33 @@
+\begin{thebibliography}{1}
+
+\bibitem{CB26}
+Yimeng Cao and Ge~Bai.
+\newblock Sharp transitions of copy complexity in local certification of
+  typical pure states.
+\newblock {\em arXiv preprint arXiv:2611.34742v1}, November 2026.
+
+\bibitem{CLS26}
+Andrea Coladangelo, Jiahui Li, and Joseph Slote.
+\newblock Robust quantum state certification and uncertainty principles for
+  total influence.
+\newblock {\em arXiv preprint arXiv:2607.27184}, 2026.
+
+\bibitem{dMU21}
+Leonardo de~Moura and Sebastian Ullrich.
+\newblock The {Lean} 4 theorem prover and programming language.
+\newblock In {\em Automated Deduction -- CADE 28}, volume 12699 of {\em LNCS},
+  pages 625--635. Springer, 2021.
+
+\bibitem{HPS25}
+Hsin-Yuan Huang, John Preskill, and Mehdi Soleimanifar.
+\newblock Certifying almost all quantum states with few single-qubit
+  measurements.
+\newblock {\em Nature Physics}, 21:1834--1841, 2025.
+
+\bibitem{SZ21}
+Oleg Szehr and Rachid Zarouf.
+\newblock Explicit counterexamples to {Sch\"affer's} conjecture.
+\newblock {\em Journal de Math\'ematiques Pures et Appliqu\'ees}, 146:1--30,
+  2021.
+
+\end{thebibliography}

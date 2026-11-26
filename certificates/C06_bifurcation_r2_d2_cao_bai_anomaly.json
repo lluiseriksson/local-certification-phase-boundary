@@ -1,0 +1,30 @@
+{
+  "schema": "LOCAL-CERT-PHASE-1.0",
+  "id": "C06",
+  "mode": "consecutive_phase_boundary",
+  "description": "Theorem A exact bifurcation at r=2, d=2: |G_consec(4)|=29/27 > 1, true gamma_2(2)=1/35 > 1/36",
+  "r": 2,
+  "d": [
+    2,
+    1
+  ],
+  "claimed_in_consecutive_regime": false,
+  "claimed_consecutive_formula_gamma": [
+    1,
+    36
+  ],
+  "claimed_abs_G_r2": [
+    29,
+    27
+  ],
+  "true_nodes": [
+    1,
+    2,
+    4
+  ],
+  "true_tail_cutoff_M": 4,
+  "claimed_true_gamma": [
+    1,
+    35
+  ]
+}

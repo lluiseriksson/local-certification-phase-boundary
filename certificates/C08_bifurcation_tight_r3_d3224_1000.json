@@ -1,0 +1,31 @@
+{
+  "schema": "LOCAL-CERT-PHASE-1.0",
+  "id": "C08",
+  "mode": "consecutive_phase_boundary",
+  "description": "Theorem A rational bifurcation just below d_crit(3)=3.224170 at d=3224/1000",
+  "r": 3,
+  "d": [
+    403,
+    125
+  ],
+  "claimed_in_consecutive_regime": false,
+  "claimed_consecutive_formula_gamma": [
+    244140625,
+    104100659281
+  ],
+  "claimed_abs_G_r2": [
+    18401381,
+    18399744
+  ],
+  "true_nodes": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "true_tail_cutoff_M": 5,
+  "claimed_true_gamma": [
+    30517578125,
+    13012126040717
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "LOCAL-CERT-PHASE-1.0",
+  "id": "C16",
+  "mode": "blaschke_dual_sharpening",
+  "description": "Theorem C Blaschke dual asymptotic sharpening at d=3, s=100 (squared constant < 62% of Cao-Bai)",
+  "d": [
+    3,
+    1
+  ],
+  "s": 100,
+  "claimed_lambda_star": [
+    15,
+    17
+  ],
+  "sqrt_vu_ub": [
+    5323,
+    5000
+  ],
+  "claimed_sq_ratio_ub": [
+    31,
+    50
+  ]
+}

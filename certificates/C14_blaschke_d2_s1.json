@@ -1,0 +1,23 @@
+{
+  "schema": "LOCAL-CERT-PHASE-1.0",
+  "id": "C14",
+  "mode": "blaschke_dual_sharpening",
+  "description": "Theorem C Blaschke dual sharpening at d=2, s=1 (already strictly beats Cao-Bai at s=1)",
+  "d": [
+    2,
+    1
+  ],
+  "s": 1,
+  "claimed_lambda_star": [
+    4,
+    5
+  ],
+  "sqrt_vu_ub": [
+    11181,
+    10000
+  ],
+  "claimed_sq_ratio_ub": [
+    24,
+    25
+  ]
+}

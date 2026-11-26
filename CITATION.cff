@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this paper, Lean 4 formalization, or certificate suite, please cite it as below."
+title: "Exact Closed-Form Copy-Complexity Step Points, the Consecutive-Node Phase Boundary, and Sharpened Blaschke Duals in Local Quantum State Certification"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluis"
+version: "1.0.0"
+date-released: "2026-11-26"
+license: "MIT"
+repository-code: "https://github.com/lluiseriksson/local-certification-phase-boundary"

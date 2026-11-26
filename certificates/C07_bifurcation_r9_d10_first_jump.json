@@ -1,0 +1,37 @@
+{
+  "schema": "LOCAL-CERT-PHASE-1.0",
+  "id": "C07",
+  "mode": "consecutive_phase_boundary",
+  "description": "Theorem A FIRST r+1 integer threshold jump at r=9, d=10: 12^10-10^10 > 2*11^10, solved by second regime {1..9,11}",
+  "r": 9,
+  "d": [
+    10,
+    1
+  ],
+  "claimed_in_consecutive_regime": false,
+  "claimed_consecutive_formula_gamma": [
+    1,
+    35958682112
+  ],
+  "claimed_abs_G_r2": [
+    2361812693,
+    2357947691
+  ],
+  "true_nodes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+  ],
+  "true_tail_cutoff_M": 11,
+  "claimed_true_gamma": [
+    10,
+    359352988499
+  ]
+}

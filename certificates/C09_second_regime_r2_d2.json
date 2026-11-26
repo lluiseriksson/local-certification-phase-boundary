@@ -1,0 +1,16 @@
+{
+  "schema": "LOCAL-CERT-PHASE-1.0",
+  "id": "C09",
+  "mode": "second_regime_exact",
+  "description": "Theorem B qubit recovery: gamma_2(2) = 1/35 (matching Cao & Bai Table I)",
+  "r": 2,
+  "d": [
+    2,
+    1
+  ],
+  "claimed_gamma2": [
+    1,
+    35
+  ],
+  "tail_cutoff_M": 4
+}

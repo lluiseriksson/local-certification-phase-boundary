@@ -1,0 +1,7 @@
+{"plugins": [],
+ "package": "local_cert_phase",
+ "options": {},
+ "name": "LocalCertPhase",
+ "isModule": false,
+ "importArts": {},
+ "dynlibs": []}

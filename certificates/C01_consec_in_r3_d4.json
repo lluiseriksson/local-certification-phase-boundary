@@ -1,0 +1,17 @@
+{
+  "schema": "LOCAL-CERT-PHASE-1.0",
+  "id": "C01",
+  "mode": "consecutive_phase_boundary",
+  "description": "Theorem A in-regime: r=3, d=4 (first integer above d_crit(3)=3.224)",
+  "r": 3,
+  "d": [
+    4,
+    1
+  ],
+  "claimed_in_consecutive_regime": true,
+  "claimed_consecutive_formula_gamma": [
+    1,
+    776
+  ],
+  "tail_cutoff_M": 4
+}

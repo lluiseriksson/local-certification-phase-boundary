@@ -1,0 +1,17 @@
+{
+  "schema": "LOCAL-CERT-PHASE-1.0",
+  "id": "C04",
+  "mode": "consecutive_phase_boundary",
+  "description": "Theorem A post-jump in-regime: r=9, d=11 (first integer above d_crit(9)=10.008)",
+  "r": 9,
+  "d": [
+    11,
+    1
+  ],
+  "claimed_in_consecutive_regime": true,
+  "claimed_consecutive_formula_gamma": [
+    1,
+    81897958225
+  ],
+  "tail_cutoff_M": 10
+}

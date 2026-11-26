@@ -1,0 +1,17 @@
+{
+  "schema": "LOCAL-CERT-PHASE-1.0",
+  "id": "C03",
+  "mode": "consecutive_phase_boundary",
+  "description": "Theorem A last r+1 integer threshold: r=8, d=9 (d_crit(8)=8.875 < 9)",
+  "r": 8,
+  "d": [
+    9,
+    1
+  ],
+  "claimed_in_consecutive_regime": true,
+  "claimed_consecutive_formula_gamma": [
+    1,
+    1372684090
+  ],
+  "tail_cutoff_M": 9
+}

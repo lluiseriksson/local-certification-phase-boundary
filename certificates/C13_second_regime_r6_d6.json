@@ -1,0 +1,16 @@
+{
+  "schema": "LOCAL-CERT-PHASE-1.0",
+  "id": "C13",
+  "mode": "second_regime_exact",
+  "description": "Theorem B new d=6 qudit step point: gamma_6(6) = 1/1103479",
+  "r": 6,
+  "d": [
+    6,
+    1
+  ],
+  "claimed_gamma2": [
+    1,
+    1103479
+  ],
+  "tail_cutoff_M": 8
+}

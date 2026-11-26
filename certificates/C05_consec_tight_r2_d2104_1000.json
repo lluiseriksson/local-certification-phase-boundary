@@ -1,0 +1,17 @@
+{
+  "schema": "LOCAL-CERT-PHASE-1.0",
+  "id": "C05",
+  "mode": "consecutive_phase_boundary",
+  "description": "Theorem A rational boundary stress-test just above d_crit(2)=2.103803 at d=2104/1000",
+  "r": 2,
+  "d": [
+    263,
+    125
+  ],
+  "claimed_in_consecutive_regime": true,
+  "claimed_consecutive_formula_gamma": [
+    1953125,
+    76598572
+  ],
+  "tail_cutoff_M": 3
+}
